@@ -10,13 +10,13 @@ The photographs are AI-generated illustrations for the demo. They are not verifi
 
 | File in `images/` | Used for |
 | --- | --- |
-| `accra-evening.jpg` | First hero photo, sunset balcony |
-| `stays-hero.jpg` | Second hero photo, room near campus |
-| `coast.jpg` | Third hero photo, coastal retreat |
-| `stays-exterior.jpg` | For hosts background and residence listing |
-| `guest.jpg` | How it works portrait |
-| `signature.jpg`, `madina.jpg`, `westlands.jpg`, `studio.jpg` | Short stays |
-| `stays-room.jpg` | Twin hostel room |
+| `accra-evening.webp` | First hero photo, sunset balcony |
+| `stays-hero.webp` | Second hero photo, room near campus |
+| `coast.webp` | Third hero photo, coastal retreat |
+| `stays-exterior.webp` | For hosts background and residence listing |
+| `guest.webp` | How it works portrait |
+| `signature.webp`, `madina.webp`, `westlands.webp`, `studio.webp` | Short stays |
+| `stays-room.webp` | Twin hostel room |
 
 The source file references, descriptions and sample property details are in `src/stays.ts`. Keep the same filenames when replacing photos. Vite serves these files from `images/` during development and copies them to `dist/images/` for production.
 

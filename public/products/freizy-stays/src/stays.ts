@@ -1,14 +1,14 @@
 export const photos = {
-  sunset: './images/accra-evening.jpg',
-  guest: './images/guest.jpg',
-  coast: './images/coast.jpg',
-  tower: './images/signature.jpg',
-  madina: './images/madina.jpg',
-  westlands: './images/westlands.jpg',
-  studio: './images/studio.jpg',
-  bedroom: './images/stays-hero.jpg',
-  residence: './images/stays-exterior.jpg',
-  twin: './images/stays-room.jpg',
+  sunset: './images/accra-evening.webp',
+  guest: './images/guest.webp',
+  coast: './images/coast.webp',
+  tower: './images/signature.webp',
+  madina: './images/madina.webp',
+  westlands: './images/westlands.webp',
+  studio: './images/studio.webp',
+  bedroom: './images/stays-hero.webp',
+  residence: './images/stays-exterior.webp',
+  twin: './images/stays-room.webp',
 };
 
 export const slides = [
