@@ -2,13 +2,13 @@
 
 ## Logo (used in the header, footer and download section)
 
-`images/stays-logo.svg` embeds the transparent 128-pixel [Stays house mark](https://freizy.com/products/freizy-stays/public/logo.webp?v=2) from the published product site. `src/Brand.tsx` pairs it with the STAYS lettering, and the same image is used as the favicon.
+`images/stays-logo.svg` embeds the Stays house mark. `src/Brand.tsx` pairs it with the STAYS lettering; `favicon.svg` uses the same brand mark.
 
 ## Background and listing pictures
 
 The photographs are AI-generated illustrations for the demo. They are not verified photographs of the named properties. Replace them with approved photographs before using them for live listings.
 
-| File in `public/images/` | Used for |
+| File in `images/` | Used for |
 | --- | --- |
 | `accra-evening.jpg` | First hero photo, sunset balcony |
 | `stays-hero.jpg` | Second hero photo, room near campus |
@@ -18,13 +18,13 @@ The photographs are AI-generated illustrations for the demo. They are not verifi
 | `signature.jpg`, `madina.jpg`, `westlands.jpg`, `studio.jpg` | Short stays |
 | `stays-room.jpg` | Twin hostel room |
 
-The source file references, descriptions and sample property details are in `src/stays.ts`. Keep the same filenames when replacing photos. The website loads the files from `public/images/` in development and `dist/images/` in production.
+The source file references, descriptions and sample property details are in `src/stays.ts`. Keep the same filenames when replacing photos. Vite serves these files from `images/` during development and copies them to `dist/images/` for production.
 
-## Updating the standalone file
+## Build and deployment
 
-Run `npm run build && node scripts/export.mjs` after changing the source. This creates `stays.html` at the project root and in `dist/` with the images, fonts, CSS and interactive demo embedded. Only the outbound links require internet access.
+Edit `index.template.html` for page metadata and run `npm run build` after source changes. It creates `dist/index.html` with same-origin, fingerprinted scripts, styles and fonts. The parent Netlify build publishes `index.html` from `public/products/freizy-stays/`; keep its `assets/` and `images/` paths intact.
 
-The two store destinations in `src/Brand.tsx` are used for both the store buttons and the QR codes. They currently link to store searches. Replace them with the publisher's direct app listing URLs when available, then re-export.
+The two store destinations in `src/Brand.tsx` are used for both the store buttons and the QR codes. They currently link to store searches. Replace them with the publisher's direct app listing URLs when available.
 
 ## Where to get real photography instead
 

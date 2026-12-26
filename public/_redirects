@@ -1,4 +1,7 @@
 # Subdomain: serve the Stays page (and its relative assets) at the root.
+# Keep the previous standalone page URL indexed through a permanent redirect.
+https://stays.freizy.com/stays.html  https://stays.freizy.com/  301!
+/products/freizy-stays/stays.html  /products/freizy-stays/  301!
 https://stays.freizy.com/*  /products/freizy-stays/:splat  200!
 
 # First-party proxy for Plausible (removes the last third-party JS/CSS request

@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://stays.freizy.com/sitemap.xml

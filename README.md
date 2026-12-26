@@ -111,9 +111,12 @@ with normal `<a href>` elements, not React Router `Link`s.
 
 ## Stays
 
-`public/products/freizy-stays/index.html` is hand-built and intentionally
-excluded from `seo:pages`. Its CSS lives in `stays.css`, fonts in `fonts.css` /
-`fonts/`, and images in `public/images/`.
+`public/products/freizy-stays/index.html` is the static Vite build and is
+intentionally excluded from `seo:pages`. Its fingerprinted JavaScript, CSS and
+fonts live in `assets/`; the React source and build files remain beside it.
+Edit `index.template.html` for its metadata before rebuilding.
+Images, `robots.txt`, `sitemap.xml`, `.well-known/security.txt` and the
+subdomain favicons are kept at stable paths for crawlers and clients.
 
 `public/_redirects` maps `https://stays.freizy.com/*` to
 `/products/freizy-stays/:splat` with a 200 rewrite, preserving every path. The
@@ -138,8 +141,8 @@ not assume the client-side checks are a security boundary.
   third-party script origin.
 - CSP reports go to `netlify/edge-functions/csp-report.js` (204 for valid
   reports, 405 for other methods).
-- Fingerprinted assets and fonts are cached for a year. Stays images use `?v=`
-  in the markup, so bump the version when replacing one.
+- Fingerprinted assets and fonts are cached for a year. Stays images use a
+  short cache with background refresh because their filenames are stable.
 - `netlify.toml` holds the build command, publish directory and Node version.
   `public/_headers` and `public/_redirects` remain the source of truth for
   headers and redirects.
