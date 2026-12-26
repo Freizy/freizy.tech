@@ -68,7 +68,7 @@ export const Footer: FC = () => {
           </div>
         </div>
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-[12px] text-neutral-400">
-          <span>© {new Date().getFullYear()} Freizy Technologies. All rights reserved.</span>
+          <span>© 2027 Freizy Technologies. All rights reserved.</span>
           <span className="flex gap-5">
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy</Link>
             <Link to="/terms" className="hover:text-white transition-colors">Terms</Link>

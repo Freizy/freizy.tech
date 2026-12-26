@@ -82,6 +82,18 @@ function Hero() {
   const { setExpanded } = useDemo();
   const move = (delta: number) => setSlide(index => (index + delta + slides.length) % slides.length);
 
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const interval = window.setInterval(() => {
+      if (document.visibilityState === 'visible') {
+        setSlide(index => (index + 1) % slides.length);
+      }
+    }, 5000);
+
+    return () => window.clearInterval(interval);
+  }, []);
+
   return (
     <section className="hero" aria-labelledby="hero-heading">
       <div className="hero-art" aria-hidden="true">
@@ -264,7 +276,7 @@ function Footer() {
           <a className="back-top" href="#top" aria-label="Back to top"><ArrowUp /></a>
         </div>
         <div className="footer-info flex justify-between">
-          <span>&copy; {new Date().getFullYear()} Stays. Accra, Ghana.</span>
+          <span>&copy; 2027 Stays. Accra, Ghana.</span>
           <a href="tel:+233240352196">+233 24 035 2196</a>
         </div>
       </div>
